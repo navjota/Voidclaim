@@ -15,7 +15,7 @@ it once per tab or cross-link; do not paraphrase cue ids.
 ## Cutscenes tab — summary card (top), then full spec in sections
 - In-engine scenes in VoidEngine (WebGL2 + Three.js), no pre-rendered video ever —
   Navjot chose option 2.
-- Director plays authored shots over the live gameplay scene; HUD retained GTA-style in
+- Director plays authored shots over the live gameplay scene; HUD retained open-world-style in
   vignettes (credits tick, rose-window radar), full-ceremony only for intro/prestige.
 - Templates: intro "Keep a light on it" (~14s, Launch live at 1.5s), 14 event vignettes
   (6–10s + choice, 3s short form), Deb (~12s), Greg (~12s), prestige tea ceremony

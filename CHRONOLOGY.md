@@ -45,7 +45,7 @@ All times Australia/Sydney (AEDT, UTC+11). Sources: file timestamps on disk (exa
 - Game Dev Room log entries #1–#9 were batch-published at 22:16 AEDT and #10–#11 at 22:47 AEDT; within those minutes, log sequence numbers give the order. See the "Chronology (timestamped, 20 Dec 2026)" recap entry (#17) in Game Dev Room.
 - Dev Studio (slug `dev-studio`): could NOT be updated — no artifact exists under that slug as of this pass (artifact catalog/status report it deleted or never present under that slug), so its ticker/log could not be read or reformatted.
 
-## SpaceX FRR Must-Fix package — 21 Dec 2026
+## FRR Must-Fix package — 21 Dec 2026
 
 - 21 Dec 2026, 01:26 AEDT — Nav approved the Must-Fix package ("sure") after the FRR board returned NO-GO for wider release.
 - 21 Dec 2026, 01:27 AEDT — Baseline save captured via get_state before any change (+₡142 offline grant on that load, the game's own grant; progression baseline: ₡1,636.07, lifetime ₡3,036.07, rigs mk1×1, tutorial step 5, Lumen 8, cathedral 61, pendingExpedition seed 6 stage "flight"). Baseline stored at hidden_files/mustfix-baseline-save.json. Live version at start: v9.

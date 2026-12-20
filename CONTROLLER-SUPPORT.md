@@ -3,7 +3,7 @@
 Status: planning/spec only (20 Dec 2026). No production yet. Pillar: simple surface, exciting depth — controller is an optional comfort layer, never required; touch remains first-class.
 
 ## Approach
-- Browser **Gamepad API** (`navigator.getGamepads()`, `gamepadconnected/disconnected`), polled in the render loop. Works in Muse space/browser for Bluetooth/USB pads (Xbox, PlayStation, Switch Pro, generic) subject to OS/browser pairing.
+- Browser **Gamepad API** (`navigator.getGamepads()`, `gamepadconnected/disconnected`), polled in the render loop. Works in Muse space/browser for Bluetooth/USB pads (major console pads and generic pads) subject to OS/browser pairing.
 - Standard mapping assumed (`gamepad.mapping === "standard"`); non-standard pads get a sensible fallback + remap screen.
 - One input abstraction: `InputAction` events (Confirm, Back, Navigate, PowerUp1–4, Camera, Pause) fed by touch, keyboard/mouse, or gamepad. Game logic never reads raw buttons.
 
@@ -31,7 +31,7 @@ Dead zones ~0.15, navigation repeat delay 350ms then 90ms, analogue triggers thr
 - Tech tree: stick moves pane-to-pane along branches, A lights/inspects, recommended next node pre-focused.
 
 ## Prompts switch automatically
-- Last-used input wins: touch → tap prompts, keyboard → key caps, gamepad → button glyphs (Xbox/PlayStation/Nintendo labels by pad id, generic fallback).
+- Last-used input wins: touch → tap prompts, keyboard → key caps, gamepad → button glyphs (console-vendor labels by pad id, generic fallback).
 - Prompts update live on connect/disconnect; disconnect mid-expedition pauses and shows "controller disconnected — tap to continue" (no lost progress, idle rigs keep ticking).
 - First connect shows a one-card "Controller connected" with the 5 core buttons; dismiss with A or tap. No tutorial wall.
 
@@ -42,7 +42,7 @@ Dead zones ~0.15, navigation repeat delay 350ms then 90ms, analogue triggers thr
 
 ## Testing
 - Probe: simulated gamepad state in builder tests for focus graph traversal of every sheet, prompt switching, disconnect pause.
-- Device matrix before release: Xbox + DualSense + Switch Pro on iOS/Android/desktop browsers; check pairing, glyph labels, rumble support variance.
+- Device matrix before release: major console pads on iOS/Android/desktop browsers; check pairing, glyph labels, rumble support variance.
 - Fun gate addition: complete first expedition + buy first tech node controller-only, no touch.
 
 ## Release portability

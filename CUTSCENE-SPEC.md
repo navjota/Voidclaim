@@ -32,7 +32,7 @@ no unskippable scene longer than 6 s, no scene that delays a decision past spec 
    numbers, or a choice — it lands on the choice/result, not past it.
 3. **Decisions outrank drama.** Spec D: a meaningful decision every 15–30 s, never >30 s pure
    watching, first Launch tap ≤5 s. Cutscenes are budgeted against that cadence (§2.4, §11).
-4. **HUD is diegetic, GTA-style.** Like the reference language (third-person orbit, minimap and
+4. **HUD is diegetic, open-world-style.** Like the reference language (third-person orbit, minimap and
    HUD retained, line delivery, thumbs-up beat), most Voidclaim scenes keep the HUD alive and
    the world running — the joke lands *inside* the tycoon, not in a film that interrupts it.
    Only intro/prestige go full-ceremony with HUD faded (§6, §7.7 mapping).
@@ -216,7 +216,7 @@ outside geometry — validator enforces radius ≥ anchor clearance).
 
 | Shot | Definition | Grammar / use |
 |---|---|---|
-| `orbit` | azimuth sweep around anchor, fixed radius/elevation | GTA-reference establishing move; Deb arrival, Greg pass, noodles. Sweep ≤60°/shot, ≤12°/s |
+| `orbit` | azimuth sweep around anchor, fixed radius/elevation | open-world-reference establishing move; Deb arrival, Greg pass, noodles. Sweep ≤60°/shot, ≤12°/s |
 | `dolly` | radius change along view axis, target fixed | slow reveal/pull-back; prestige rise |
 | `push-in` | radius shrink + slight FOV tighten (44→40°) | line delivery, reaction beat |
 | `two-shot` | frame two anchors, slow lateral drift | tea with Deb, Founder+Miner |
@@ -356,11 +356,11 @@ a vehicle, never harmed, never explained (art book §4) — scenes obey this abs
   visually-hidden status line (spec C §7). Text scales to 200% (sheet scrolls, stage shrinks).
   Colour never sole signal: speaker = name + portrait + colour.
 
-### 6.2 HUD during cutscenes (the GTA rule)
+### 6.2 HUD during cutscenes (the minimap rule)
 
 Retained HUD is what makes a vignette feel in-world. Three tiers, keyframed per §2.2 `hud` track:
 
-| Element | Sting | Vignette (GTA-style) | Ceremony |
+| Element | Sting | Vignette (open-world-style) | Ceremony |
 |---|---|---|---|
 | Credits ₡ + idle rate | stays | **stays, ticks live** | fades to 0, returns on exit |
 | Shards / sector name | stays | stays (dim 70%) | sector name becomes title card |
@@ -376,7 +376,7 @@ hero asteroid centre, ship/Deb/Greg as shaped markers on tracery petals (ship = 
 triangle, rig = candle arch, Deb = plum diamond, Greg = large indigo oval — shape + colour,
 never colour alone, art §8),
 rotating slowly with camera azimuth. It is presentational (positions read from scene state,
-no new gameplay information, no tap target) — the GTA minimap translated into tracery. Whether
+no new gameplay information, no tap target) — the action-game minimap translated into tracery. Whether
 it graduates to permanent gameplay HUD is an open question (§12); v1 cutscene-only avoids
 re-litigating spec C layout.
 
@@ -464,7 +464,7 @@ shots 3–4 inside this longer frame; skippable throughout, †short form = thos
 | 2 | 2 s | `push-in` | Engineer `celebrate-hop`, acolyte bot counter-bob: "She's praying already. They do that." |
 | 3 | 1 s | blend home | `+₡/s` floater, idle rate ticks up in retained HUD — payoff shown, per spec D minute-2 gate. Control returns ≤5 s after buy tap |
 
-### 7.7 Worked example — GTA-spaghetti template → "Space-Noodles at the Chapel Rig"
+### 7.7 Worked example — spaghetti-scene template → "Space-Noodles at the Chapel Rig"
 
 The reference video's language: third-person orbit around a character eating spaghetti,
 minimap + HUD fully retained, deadpan line delivery, thumbs-up beat, world carrying on.

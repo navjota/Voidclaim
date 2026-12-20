@@ -1,7 +1,7 @@
 # Voidclaim Tycoon — UI Overhaul Spec (FROZEN)
 
 Written 21 Dec 2026 (Australia/Sydney), from Nav's iPhone screenshot of the live game
-(v14, after P0/P1 + SpaceX Must-Fix patches). Scope: layout / HUD / panels ONLY.
+(v14, after P0/P1 + FRR Must-Fix patches). Scope: layout / HUD / panels ONLY.
 No gameplay, economy, balance, content or save-format changes. Gothic-cute art
 direction (ART-BOOK.md palettes, fonts, arch/brass/candle motifs, theme.css vars) stays.
 
@@ -83,7 +83,7 @@ direction (ART-BOOK.md palettes, fonts, arch/brass/candle motifs, theme.css vars
 
 ## Invariants (grep-verify after every patch, do not regress)
 
-- 5Hz rebuild fix, audio click fixes, all PM P0/P1 fixes, SpaceX Must-Fix
+- 5Hz rebuild fix, audio click fixes, all PM P0/P1 fixes, FRR Must-Fix
   v10–v14 (save survival, sequence numbers, import hardening, expedition
   resume, 2D fallback, engine.dispose) — all intact.
 - Save schema stays version 2; no save-format change; Nav's live save
