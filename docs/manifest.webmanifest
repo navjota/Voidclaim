@@ -1,0 +1,15 @@
+{
+  "name": "Voidclaim Tycoon",
+  "short_name": "Voidclaim",
+  "description": "A gothic-cute space mining tycoon: launch, drill, haul, and let your rigs mine while you're away.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0a1f",
+  "theme_color": "#0d0a1f",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
