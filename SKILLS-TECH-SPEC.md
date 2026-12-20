@@ -76,7 +76,7 @@ All yield feeds **one additive pool hard-capped +25%/expedition** (typical +10�
 - **R4 Mastery 51–99:** cosmetic only (titles/gold petals), no +0.5% power — respects cap-at-50 intent, zero economy risk.
 - **R5 Shards unspent:** tech uses Lumen+credits; shards stay passive +3% and Charter Ring thresholds. Respec pricing unchanged.
 - **R6 Spec A one-time upgrades retire into tech nodes** (single owner: tech tree). Crew Training +50% XP repriced/capped within +75% total XP ceiling; tech/power-up XP bonuses stay small.
-- **R7 Duplicate milestones single-owner:** offline cap (hard ceiling 12h, rate frozen 50%), tip jar, re-roll owned by tech tree; Spec B duplicates removed. Piloting 20 re-roll and Deb-Proof Contract never both apply to one check.
+- **R7 Duplicate milestones single-owner:** offline cap (hard ceiling 8h, rate frozen 50%, per ARCHITECTURE.md), tip jar, re-roll owned by tech tree; Spec B duplicates removed. Piloting 20 re-roll and Deb-Proof Contract never both apply to one check.
 - **R8 Ability unlock ownership:** skill lvl-10 actives (Crack the Rose etc.) are the headline actives; power-up six are supporting buttons. Where names overlap (Greg's Blessing skill vs tech), tech node owns unlock, power-up spec owns effect/cooldown. Loadout: slot 1 base, slot 2 Voidglass capstone/The Ninth Window, slot 3 "Second Choir Loft" tech. Stacking cap +25% pool (30% absolute max late tech).
 - **R9 No crafting/inventory:** consumables bought/dropped only (ore auto-sells, frozen). If future materials system arrives, attach there.
 - **R10 Save schema:** extend with perks map, calling, inspiration, active charges, tech nodes/forks, Lumen, loadout — versioned migration per Release Portability.

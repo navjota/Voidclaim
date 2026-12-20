@@ -1,0 +1,9 @@
+# Internal bookkeeping — not part of the project archive
+hidden_files/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
