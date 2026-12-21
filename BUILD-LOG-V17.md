@@ -706,3 +706,28 @@ https://navjota.github.io/Voidclaim/ serves HTTP 200, the remote
 assets serve HTTP 200 on the Pages domain, and the old
 `index-z3w83yxc.js` returns 404. Local bookkeeping commits: source
 patch `e21436e`, this log entry.
+
+### Repo reconciliation — GitHub canonical (2026-12-21 14:33 AEDT)
+
+The two unrelated histories (14 local commits vs 21 connector snapshot
+commits, no common ancestor) are reconciled. Per RECONCILE-PLAN.md, a
+branch `reconcile/github-canonical` was built in a throwaway clone:
+GitHub `main` history with the full local state grafted on top as
+additive commits only (126 files added, 0 modified, 0 deleted —
+`game-v17/`, `game/` v16 archive, the 8 `assets/*.webp` binaries the
+connector could never push, v17-era root docs, `ui-overhaul/`
+screenshots). For this push the branch was refreshed onto the then-
+current GitHub tip `8e5c9e6` (overdrive build) and to local `main`
+@ `f5d10e8`, then pushed fast-forward over HTTPS using an approved
+credential supplied at push time and never stored in the repo:
+`8e5c9e6..1d5c1e1`.
+Verified post-push: remote `main` tip is `1d5c1e1`; the `docs/`
+subtree hash is unchanged at
+`dde8f2d5a46ae9677892635f9dde50ee7e03257f`, so the live Pages build
+did not change by one byte — https://navjota.github.io/Voidclaim/
+still serves `index-x1a6jgh5.js` / `index-b64pctgr.css` with HTTP
+200; all 8 WebP art assets are present on GitHub under `assets/`.
+GitHub is now the single canonical copy of the repo. First run of
+this push stopped on a system execution-risk flag against the
+fetched repo content; Nav approved proceeding in plain words and
+the second run completed.

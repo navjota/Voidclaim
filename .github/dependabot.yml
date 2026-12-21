@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/game-v17"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/game"
+    schedule:
+      interval: "weekly"
