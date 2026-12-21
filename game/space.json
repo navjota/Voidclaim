@@ -1,0 +1,8 @@
+{
+  "description": "Voidclaim Tycoon, a gothic-cute space mining tycoon game with expeditions, idle rigs, skills, tech tree and prestige.",
+  "entry": "client/dist/index.html",
+  "name": "Voidclaim Tycoon",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "voidclaim-tycoon-2"
+}

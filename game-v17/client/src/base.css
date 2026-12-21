@@ -1,0 +1,100 @@
+/* Standalone base styles — replaces the foundational container styles the
+ * Muse spaces runtime injected via @hatch/space-sdk's styles.css
+ * (side-effect-imported by the old RPC client). Only the rules this game
+ * relies on are carried over: full-viewport root, safe-area variables,
+ * hatch-space-root sizing/padding, and the interaction defaults. */
+
+:root {
+  --twsa-safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --twsa-safe-area-inset-right: env(safe-area-inset-right, 0px);
+  --twsa-safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+  --twsa-safe-area-inset-left: env(safe-area-inset-left, 0px);
+}
+
+html,
+body,
+[data-generated-space-root] {
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg, #0d0a1f);
+}
+
+html img,
+html video,
+html canvas {
+  height: revert-layer;
+}
+
+[data-generated-space-root] {
+  inset: 0;
+  /* The shell must NEVER scroll: the app is a fixed-height, no-scroll
+     layout, and a scrollable root lets the whole UI shift up by the
+     safe-area padding (measured 34px on iPhone) — on iOS the painted
+     buttons then sit above their hit areas and taps land low.
+     Internal panels (sheets) own their own overflow-y-auto. */
+  overflow: hidden;
+  position: fixed;
+  scrollbar-width: none;
+}
+
+[data-generated-space-root]::-webkit-scrollbar {
+  display: none;
+}
+
+.hatch-space-root[data-hatch-space-root] {
+  box-sizing: border-box;
+  /* Exactly the root's height — NOT min-height:100dvh, which stacked
+     the safe-area padding-bottom ON TOP of a full-viewport child and
+     made the shell scrollable by exactly that inset. With border-box
+     height the padding now insets the app area instead. */
+  height: 100%;
+  padding-bottom: max(
+    var(--bottom-padding, 0px),
+    var(--twsa-safe-area-inset-bottom, 0px)
+  );
+  background: var(--bg, #0d0a1f);
+  color: var(--text, #f6ecd8);
+}
+
+@layer base {
+  :where(button, [role="button"], [role="tab"], [role="menuitem"], [role="option"],
+    [role="switch"], [role="checkbox"], [role="radio"], a[href], summary, select,
+    input:is([type="checkbox"], [type="radio"], [type="file"], [type="range"],
+      [type="color"], [type="submit"], [type="button"], [type="reset"])) {
+    cursor: pointer;
+  }
+  :where(:disabled, [aria-disabled="true"]) {
+    cursor: not-allowed;
+  }
+  @media (hover: hover) {
+    :where(button, [role="button"], [role="tab"], [role="menuitem"], [role="option"]):where(:hover:not(:disabled, [aria-disabled="true"])) {
+      background-image: linear-gradient(color-mix(in srgb, currentColor 9%, transparent), color-mix(in srgb, currentColor 9%, transparent));
+    }
+  }
+  :where(button, [role="button"], [role="tab"], [role="menuitem"], [role="option"]):where(:active:not(:disabled, [aria-disabled="true"])) {
+    background-image: linear-gradient(color-mix(in srgb, currentColor 16%, transparent), color-mix(in srgb, currentColor 16%, transparent));
+  }
+  :where(:focus-visible) {
+    outline: 2px solid var(--space-accent, var(--accent, Highlight));
+    outline-offset: 2px;
+  }
+  :where(body) {
+    overflow-wrap: break-word;
+  }
+  :where(input, select, textarea) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  :where(canvas, pre) {
+    max-width: 100%;
+  }
+  @media (max-width: 640px) {
+    :where(button, [role="button"], [role="tab"], [role="menuitem"], select, input[type="checkbox"], input[type="radio"]) {
+      touch-action: manipulation;
+    }
+  }
+}
