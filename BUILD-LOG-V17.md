@@ -687,3 +687,22 @@ the render loop); no draw-call changes.
   with only one branch at T2 the Light button stays disabled.
 - Typecheck: only the pre-existing `logic.ts` CONSUMABLE_IDS
   TS6133 warning, unchanged.
+
+### Pages push — Resonance Amplifier overdrive live (2026-12-21 14:30 AEDT)
+
+Nav approved the push. The overdrive pages build was copied into
+`docs/` and pushed via the GitHub connector snapshot push: commit
+`626dd13` ("Update GitHub Pages to Resonance Amplifier overdrive
+build (unlockable combo x25, docs/)") — `docs/index.html`,
+`docs/manifest.webmanifest`, `docs/assets/index-x1a6jgh5.js`,
+`docs/assets/index-b64pctgr.css`, `docs/icons/icon.svg`. The CSS
+bundle is byte-identical to the hitbox-fix build (same
+`index-b64pctgr.css` hash), so the only stale asset was the old JS:
+`docs/assets/index-z3w83yxc.js` deleted individually (commit
+`8e5c9e6`). Verified live after redeploy:
+https://navjota.github.io/Voidclaim/ serves HTTP 200, the remote
+`docs/index.html` at head `8e5c9e6` references
+`index-x1a6jgh5.js` + `index-b64pctgr.css`, the new JS and CSS
+assets serve HTTP 200 on the Pages domain, and the old
+`index-z3w83yxc.js` returns 404. Local bookkeeping commits: source
+patch `e21436e`, this log entry.
